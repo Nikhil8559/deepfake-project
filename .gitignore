@@ -1,0 +1,11 @@
+
+models/*.pt
+models/*.h5
+models/*.pth
+home-project/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+
